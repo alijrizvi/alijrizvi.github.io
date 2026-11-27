@@ -26,7 +26,6 @@
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Hide scrollbar for clean filter row while keeping scrollability */
         .scrollbar-none::-webkit-scrollbar { display: none; }
         .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
         
@@ -63,7 +62,7 @@
             <aside class="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-20 lg:self-start space-y-5">
                 <div class="bg-surfaceBg border border-borderLight p-6 sm:p-7 rounded-2xl shadow-sm hover:shadow-md transition space-y-4">
                     
-                    <!-- Headshot & Profile Header (Left Aligned) -->
+                    <!-- Headshot & Profile Header -->
                     <div class="space-y-3">
                         <div class="relative group w-full max-w-[200px]">
                             <div class="absolute -inset-0.5 bg-gradient-to-r from-navyPrimary to-navyAccent rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-300"></div>
@@ -80,14 +79,14 @@
                             </p>
                             <p class="text-xs text-slate-600 font-mono font-medium">M.S. Data Science</p>
 
-                            <!-- Left-Aligned Certifications Row with Official SVG Logos -->
+                            <!-- Certifications Row with Official SVG Logos -->
                             <div class="flex items-center space-x-2 pt-1">
                                 <span class="text-xs text-slate-600 font-mono font-medium">Certifications</span>
                                 <div class="flex items-center space-x-2.5 text-slate-800">
                                     <!-- 1. Google -->
                                     <i class="fa-brands fa-google hover:text-blue-600 transition text-xs" title="Google Analytics Certified"></i>
                                     
-                                    <!-- 2. IBM (Official 8-Bar SVG Logo) -->
+                                    <!-- 2. IBM -->
                                     <svg class="w-4 h-3.5 fill-current hover:text-blue-700 transition" viewBox="0 0 24 16" title="IBM Data Science Pro Certified">
                                         <path d="M0 0h5v2H0V0zm0 3.5h5v2H0v-2zm0 3.5h5v2H0V7zm0 3.5h5v2H0v-2zm0 3.5h5v2H0v-2zm7-14h5v2H7V0zm0 3.5h5v2H7v-2zm0 3.5h5v2H7V7zm0 3.5h5v2H7v-2zm0 3.5h5v2H7v-2zm7-14h10v2H14V0zm0 3.5h10v2H14v-2zm0 3.5h10v2H14V7zm0 3.5h10v2H14v-2zm0 3.5h10v2H14v-2z"/>
                                     </svg>
@@ -95,12 +94,12 @@
                                     <!-- 3. AWS -->
                                     <i class="fa-brands fa-aws hover:text-amber-600 transition text-sm" title="AWS Cloud Practitioner Essentials"></i>
                                     
-                                    <!-- 4. Databricks (Layered Stack SVG) -->
+                                    <!-- 4. Databricks -->
                                     <svg class="w-3.5 h-3.5 fill-current hover:text-red-600 transition" viewBox="0 0 24 24" title="Databricks GenAI Certified">
                                         <path d="M19 6l-7-4-7 4 7 4 7-4zm0 4l-7 4-7-4v2.5l7 4 7-4V10zm0 4l-7 4-7-4v2.5l7 4 7-4V14z"/>
                                     </svg>
                                     
-                                    <!-- 5. Claude / Anthropic (Official Asterisk / Splash Emblem) -->
+                                    <!-- 5. Claude / Anthropic -->
                                     <svg class="w-3.5 h-3.5 fill-current hover:text-amber-700 transition" viewBox="0 0 24 24" title="Claude / RAG & MCP Systems - Coursera, Edureka!">
                                         <path d="M13.82 2.05L11.5 8.7l-4.5-5.35-1.8 1.8 5.35 4.5-6.65 2.32v2.56l6.65 2.32-5.35 4.5 1.8 1.8 4.5-5.35 2.32 6.65h2.56l2.32-6.65 4.5 5.35 1.8-1.8-5.35-4.5 6.65-2.32v-2.56l-6.65-2.32 5.35-4.5-1.8-1.8-4.5 5.35-2.32-6.65h-2.56z"/>
                                     </svg>
@@ -120,7 +119,7 @@
 
                     <hr class="border-borderLight my-3">
 
-                    <!-- Core Stack Tags (Compact & Fitted) -->
+                    <!-- Core Stack Tags -->
                     <div>
                         <h3 class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold mb-2">Technical Stack</h3>
                         <div class="flex flex-wrap gap-1.5 text-[11px] font-mono">
@@ -140,19 +139,20 @@
 
                     <!-- Connect / CTAs -->
                     <div class="space-y-2.5 pt-2">
-                        <!-- Vertically Enlarged Hire Me Button -->
-                        <a href="https://www.upwork.com" target="_blank" class="w-full flex items-center justify-center space-x-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm py-3.5 px-4 rounded-xl shadow-md transition duration-200">
+                        <!-- TODO: Replace with your direct Upwork freelancer profile URL -->
+                        <a href="https://www.upwork.com/freelancers/~YOUR_UPWORK_ID" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center space-x-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm py-3.5 px-4 rounded-xl shadow-md transition duration-200">
                             <i class="fa-solid fa-briefcase"></i>
                             <span>Hire Me on Upwork</span>
                         </a>
                         <div class="grid grid-cols-3 gap-2 text-center font-mono text-xs">
-                            <a href="https://github.com/alijrizvi" target="_blank" class="bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-lg text-slate-700 hover:text-navyPrimary transition">
+                            <a href="https://github.com/alijrizvi" target="_blank" rel="noopener noreferrer" class="bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-lg text-slate-700 hover:text-navyPrimary transition">
                                 <i class="fa-brands fa-github text-sm"></i><span class="block text-[10px] mt-0.5">GitHub</span>
                             </a>
-                            <a href="https://linkedin.com" target="_blank" class="bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-lg text-slate-700 hover:text-navyPrimary transition">
+                            <!-- TODO: Replace with your direct LinkedIn profile slug -->
+                            <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG" target="_blank" rel="noopener noreferrer" class="bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-lg text-slate-700 hover:text-navyPrimary transition">
                                 <i class="fa-brands fa-linkedin text-sm"></i><span class="block text-[10px] mt-0.5">LinkedIn</span>
                             </a>
-                            <a href="https://medium.com/@alijrizvi" target="_blank" class="bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-lg text-slate-700 hover:text-navyPrimary transition">
+                            <a href="https://medium.com/@alijrizvi" target="_blank" rel="noopener noreferrer" class="bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-lg text-slate-700 hover:text-navyPrimary transition">
                                 <i class="fa-brands fa-medium text-sm"></i><span class="block text-[10px] mt-0.5">Medium</span>
                             </a>
                         </div>
@@ -173,7 +173,7 @@
                         </h2>
                     </div>
 
-                    <!-- Category Buttons (Forced Single Row with Breathing Room) -->
+                    <!-- Category Buttons -->
                     <div class="flex items-center gap-2 pt-1 font-mono text-xs overflow-x-auto whitespace-nowrap scrollbar-none">
                         <button onclick="filterProjects('all')" id="btn-all" class="filter-btn active px-3.5 py-2 rounded-lg border bg-navyPrimary border-navyPrimary text-white shadow-sm transition shrink-0 font-medium">
                             All Work
@@ -190,240 +190,15 @@
                     </div>
                 </div>
 
-                <!-- PROJECT CARDS LIST -->
-                <div class="space-y-6">
+                <!-- DYNAMIC PROJECT CARDS CONTAINER (Populated via projects.js) -->
+                <div id="projects-container" class="space-y-6"></div>
 
-                    <!-- PROJECT 1: UFC/MMA Decision Intelligence Platform -->
-                    <article class="project-card ai de bg-surfaceBg border border-borderLight hover:border-navyAccent/50 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-green-50 text-green-800 border border-green-200 mb-2">
-                                    Next-Level Data Science: Human Judgment | Agentic Analytics | MLOps
-                                </span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900 hover:text-navyAccent transition">
-                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank">
-                                        Next-Gen AI Data Science: The UFC Decision Intelligence Platform
-                                    </a>
-                                </h3>
-                            </div>
-                            <span class="text-xs font-mono text-slate-500 whitespace-nowrap">Sports Analytics</span>
-                        </div>
-
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            Engineered a Streamlit application powered by local DuckDB, UFCStats-based feature ingestion and engineering, and mutli-agentic AI workflows with all documentation in Decision Logs.
-                            Transforms fighter data into unique competitor "rating cards" and creates bout simulations for every 1v1 match-up + fight breakdowns.
-                            Backed by continuous (weekly) model deployment and quality monitoring.
-                        </p>
-
-                        <!-- Skill Tags -->
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-700">
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">AI-Powered Data Science & Machine Learning</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Agentic Analytics</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Agentic AI Architecture</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">MLOps</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Containerization (Docker) & CI/CD</span>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between border-t border-slate-100 text-xs font-mono">
-                            <span class="text-emerald-700 font-medium"><i class="fa-solid fa-play"></i> Live Sports Simulations</span>
-                            <a href="https://medium.com/python-in-plain-english/next-gen-data-science-the-ufc-decision-intelligence-engine-ca91ed7161ed" target="_blank" class="text-navyAccent hover:underline font-semibold flex items-center gap-1">
-                                <span>Read Case Study</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 2: European Footballer Archetype Engine -->
-                    <article class="project-card ai de bg-surfaceBg border border-borderLight hover:border-navyAccent/50 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-orange-50 text-orange-800 border border-orange-200 mb-2">
-                                    Production-grade AI Systems & Sports Decision Science
-                                </span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900 hover:text-navyAccent transition">
-                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank">
-                                        Intelligent Data Systems: A European Footballer Archetype Engine
-                                    </a>
-                                </h3>
-                            </div>
-                            <span class="text-xs font-mono text-slate-500 whitespace-nowrap">Sports Analytics</span>
-                        </div>
-
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            Built a fully intelligent data + ML system, backed by dynamically updating streamed data from Statsbomb Hudl as well as feature-engineering + PCA + Clustering models for player classification, to re-engineer & optimize scouting methodologies in modern football.
-                        </p>
-
-                        <!-- Skill Tags -->
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-700">
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">PCA</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Agentic AI</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Semantic Analytics</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Streamlit</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Sports ML</span>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between border-t border-slate-100 text-xs font-mono">
-                            <span class="text-emerald-700 font-medium"><i class="fa-solid fa-chart-column"></i> Cutting-edge Player Scouting & Evaluation</span>
-                            <a href="https://medium.com/data-science-collective/intelligent-data-systems-designing-a-european-footballer-archetype-engine-cf776711b1d8" target="_blank" class="text-navyAccent hover:underline font-semibold flex items-center gap-1">
-                                <span>Read Case Study</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 3: AI Retail Copilot -->
-                    <article class="project-card ai de bg-surfaceBg border border-borderLight hover:border-navyAccent/50 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-blue-50 text-blue-800 border border-blue-200 mb-2">
-                                    Flagship AI Copilot
-                                </span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900 hover:text-navyAccent transition">
-                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank">
-                                        AI-Powered Retail Analytics: An End-to-End Decision Intelligence Copilot
-                                    </a>
-                                </h3>
-                            </div>
-                            <span class="text-xs font-mono text-slate-500 whitespace-nowrap">Retail & E-Commerce</span>
-                        </div>
-
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            Engineered an interactive Streamlit application powered by DuckDB, ARIMA/LSTM time-series forecasting, and a local LLM decision interface. Automatically converts raw SQL sales feeds into dynamic pricing recommendations and revenue optimization advice.
-                        </p>
-
-                        <!-- Skill Tags -->
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-700">
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Time Series (ARIMA/LSTM)</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">DuckDB</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Streamlit</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Local LLMs (Ollama)</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Dynamic Pricing</span>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between border-t border-slate-100 text-xs font-mono">
-                            <span class="text-emerald-700 font-medium"><i class="fa-solid fa-chart-line"></i> Automated Pricing Insights</span>
-                            <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" class="text-navyAccent hover:underline font-semibold flex items-center gap-1">
-                                <span>Read Case Study</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 4: Enterprise Churn Predictor -->
-                    <article class="project-card stats bg-surfaceBg border border-borderLight hover:border-navyAccent/50 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200 mb-2">
-                                    Predictive ML & Decision Science
-                                </span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900 hover:text-navyAccent transition">
-                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank">
-                                        Enterprise Customer Churn Predictor: Agile PM & Statistical Modeling
-                                    </a>
-                                </h3>
-                            </div>
-                            <span class="text-xs font-mono text-slate-500 whitespace-nowrap">Enterprise B2B</span>
-                        </div>
-
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            Built an enterprise churn prediction model deploying XGBoost and Random Forest algorithms. Validated feature impacts using ANOVA and A/B hypothesis testing to quantify customer lifetime value (LTV) risk and retention opportunities.
-                        </p>
-
-                        <!-- Skill Tags -->
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-700">
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">XGBoost</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Random Forests</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">ANOVA & A/B Testing</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Agile PM</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Customer LTV</span>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between border-t border-slate-100 text-xs font-mono">
-                            <span class="text-emerald-700 font-medium"><i class="fa-solid fa-shield-halved"></i> Retention Lift Focus</span>
-                            <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" class="text-navyAccent hover:underline font-semibold flex items-center gap-1">
-                                <span>Read Case Study</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 5: Biostatistical Cancer Analytics -->
-                    <article class="project-card stats bg-surfaceBg border border-borderLight hover:border-navyAccent/50 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-amber-50 text-amber-800 border border-amber-200 mb-2">
-                                    Biostatistics & Multivariate Analysis
-                                </span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900 hover:text-navyAccent transition">
-                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank">
-                                        A Biostatistical Approach to Breast Cancer Analytics & Modeling
-                                    </a>
-                                </h3>
-                            </div>
-                            <span class="text-xs font-mono text-slate-500 whitespace-nowrap">Healthcare Analytics</span>
-                        </div>
-
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            Applied Principal Component Analysis (PCA) for high-dimensional feature reduction, combined with L1/L2 Regularized Logistic Regression and Chi-Squared goodness-of-fit testing to isolate high-confidence diagnostic predictors.
-                        </p>
-
-                        <!-- Skill Tags -->
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-700">
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">PCA Dimensionality Reduction</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Logistic Regression (L1/L2)</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Chi-Squared Tests</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Biostatistics</span>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between border-t border-slate-100 text-xs font-mono">
-                            <span class="text-emerald-700 font-medium"><i class="fa-solid fa-microscope"></i> High-Precision Feature Selection</span>
-                            <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" class="text-navyAccent hover:underline font-semibold flex items-center gap-1">
-                                <span>Read Case Study</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- PROJECT 6: AI Engineer Blueprint -->
-                    <article class="project-card ai de bg-surfaceBg border border-borderLight hover:border-navyAccent/50 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-                            <div>
-                                <span class="inline-block px-2.5 py-0.5 rounded text-[11px] font-mono font-semibold bg-purple-50 text-purple-800 border border-purple-200 mb-2">
-                                    Systems Design & LLM Engineering
-                                </span>
-                                <h3 class="text-lg sm:text-xl font-bold text-slate-900 hover:text-navyAccent transition">
-                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank">
-                                        The AI Engineer Blueprint: Bridging Data Science & Production LLMs
-                                    </a>
-                                </h3>
-                            </div>
-                            <span class="text-xs font-mono text-slate-500 whitespace-nowrap">AI Engineering</span>
-                        </div>
-
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                            Comprehensive technical framework detailing production RAG architectures, Model Context Protocol (MCP) server integration, and asynchronous Claude/Ollama API orchestration for enterprise AI deployments.
-                        </p>
-
-                        <!-- Skill Tags -->
-                        <div class="flex flex-wrap gap-1.5 text-[11px] font-mono text-slate-700">
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Model Context Protocol (MCP)</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">RAG Pipelines</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Agentic AI Workflows</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Ollama & Claude API</span>
-                            <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-200">Systems Engineering</span>
-                        </div>
-
-                        <div class="pt-2 flex items-center justify-between border-t border-slate-100 text-xs font-mono">
-                            <span class="text-purple-700 font-medium"><i class="fa-solid fa-network-wired"></i> Full-Stack AI Architecture</span>
-                            <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" class="text-navyAccent hover:underline font-semibold flex items-center gap-1">
-                                <span>Read Case Study</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                            </a>
-                        </div>
-                    </article>
-
-                </div>
-
-                <!-- Footer Callout link to full Medium list -->
+                <!-- Footer Callout Link to Full Medium List (Always rendered after every tab) -->
                 <div class="bg-slate-100 border border-slate-200 rounded-2xl p-6 text-center space-y-3">
                     <p class="text-sm text-slate-700 font-medium">
                         Looking for my complete list of published research, SQL scripts, and statistical notebooks?
                     </p>
-                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" class="inline-flex items-center space-x-2 bg-navyPrimary hover:bg-navyAccent text-white text-xs font-semibold px-5 py-2.5 rounded-xl transition shadow">
+                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 bg-navyPrimary hover:bg-navyAccent text-white text-xs font-semibold px-5 py-2.5 rounded-xl transition shadow">
                         <span>Explore Complete Portfolio List on Medium</span>
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -438,38 +213,7 @@
         <p>&copy; 2026 Ali Rizvi. Built with Tailwind CSS & Google Gemini.</p>
     </footer>
 
-    <!-- Filter Script -->
-    <script>
-        function filterProjects(category) {
-            const cards = document.querySelectorAll('.project-card');
-            const buttons = document.querySelectorAll('.filter-btn');
-
-            // Reset button styles to inactive
-            buttons.forEach(btn => {
-                btn.classList.remove('bg-navyPrimary', 'text-white', 'border-navyPrimary', 'shadow-sm');
-                btn.classList.add('bg-slate-50', 'text-slate-700', 'border-slate-200');
-            });
-
-            // Apply active styles to clicked button
-            const activeBtn = document.getElementById(`btn-${category}`);
-            if (activeBtn) {
-                activeBtn.classList.remove('bg-slate-50', 'text-slate-700', 'border-slate-200');
-                activeBtn.classList.add('bg-navyPrimary', 'text-white', 'border-navyPrimary', 'shadow-sm');
-            }
-
-            // Show/Hide project cards
-            cards.forEach(card => {
-                if (category === 'all') {
-                    card.style.display = 'block';
-                } else {
-                    if (card.classList.contains(category)) {
-                        card.style.display = 'block';
-                    } else {
-                        card.style.display = 'none';
-                    }
-                }
-            });
-        }
-    </script>
+    <!-- Portfolio Data & Renderer -->
+    <script src="projects.js"></script>
 </body>
 </html>
