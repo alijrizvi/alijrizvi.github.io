@@ -173,13 +173,10 @@
                         </h2>
                     </div>
 
-                    <!-- Category Buttons -->
+                    <!-- Category Buttons (3 Balanced Tabs) -->
                     <div class="flex items-center gap-2 pt-1 font-mono text-xs overflow-x-auto whitespace-nowrap scrollbar-none">
-                        <button onclick="filterProjects('all')" id="btn-all" class="filter-btn active px-3.5 py-2 rounded-lg border bg-navyPrimary border-navyPrimary text-white shadow-sm transition shrink-0 font-medium">
-                            All Work
-                        </button>
-                        <button onclick="filterProjects('ai')" id="btn-ai" class="filter-btn px-3.5 py-2 rounded-lg border bg-slate-50 border-slate-200 text-slate-700 hover:border-navyPrimary hover:text-navyPrimary transition shrink-0 font-medium">
-                            🤖 Intelligent AI Systems
+                        <button onclick="filterProjects('ai')" id="btn-ai" class="filter-btn active px-3.5 py-2 rounded-lg border bg-navyPrimary border-navyPrimary text-white shadow-sm transition shrink-0 font-medium">
+                            🤖 Production AI & ML Systems
                         </button>
                         <button onclick="filterProjects('stats')" id="btn-stats" class="filter-btn px-3.5 py-2 rounded-lg border bg-slate-50 border-slate-200 text-slate-700 hover:border-navyPrimary hover:text-navyPrimary transition shrink-0 font-medium">
                             📊 Applied Stats & Analytics
@@ -188,7 +185,6 @@
                             ⚙️ Data Engineering
                         </button>
                     </div>
-                </div>
 
                 <!-- DYNAMIC PROJECT CARDS CONTAINER (Populated via projects.js) -->
                 <div id="projects-container" class="space-y-6"></div>
