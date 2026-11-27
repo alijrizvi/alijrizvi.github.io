@@ -219,21 +219,13 @@ const PROJECTS = {
 
 // Exact ordered project display per tab
 const TAB_CONFIG = {
-    all: [
-        "ufc",
-        "football",
-        "retailCopilot",
-        "churn",
-        "breastCancer",
-        "aiBlueprint"
-    ],
     ai: [
-        "ufc",          // Slot #1
-        "football",     // Slot #2
-        "batcomputer",  // Slot #3
-        "churn",        // Slot #4
-        "retailCopilot",// Slot #5
-        "aiBlueprint"   // Slot #6
+        "ufc",           // Slot #1
+        "football",      // Slot #2
+        "batcomputer",   // Slot #3
+        "churn",         // Slot #4
+        "retailCopilot", // Slot #5
+        "aiBlueprint"    // Slot #6
     ],
     stats: [
         "clickstream",
@@ -302,8 +294,8 @@ function filterProjects(category) {
         activeBtn.classList.add("bg-navyPrimary", "text-white", "border-navyPrimary", "shadow-sm");
     }
 
-    // Render selected tab's projects in exact slot order
-    const projectIds = TAB_CONFIG[category] || TAB_CONFIG.all;
+    // Render selected tab's projects in exact slot order (defaults to 'ai')
+    const projectIds = TAB_CONFIG[category] || TAB_CONFIG.ai;
     container.innerHTML = projectIds
         .map(id => PROJECTS[id])
         .filter(Boolean)
@@ -311,7 +303,7 @@ function filterProjects(category) {
         .join("");
 }
 
-// Initialize default "All Work" view on page load
+// Initialize default primary tab on page load
 document.addEventListener("DOMContentLoaded", () => {
-    filterProjects("all");
+    filterProjects("ai");
 });
