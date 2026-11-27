@@ -62,11 +62,11 @@
             <aside class="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-20 lg:self-start space-y-5">
                 <div class="bg-surfaceBg border border-borderLight p-6 sm:p-7 rounded-2xl shadow-sm hover:shadow-md transition space-y-4">
                     
-                    <!-- Headshot & Adjacent Vertical Social Links -->
+                    <!-- Headshot & Diamond Icon Cluster -->
                     <div class="space-y-3.5">
-                        <div class="flex items-stretch gap-3.5 sm:gap-4">
+                        <div class="flex items-center justify-between gap-4">
                             <!-- Left: Square Headshot -->
-                            <div class="relative group w-[152px] sm:w-[168px] shrink-0">
+                            <div class="relative group w-[156px] sm:w-[172px] shrink-0">
                                 <div class="absolute -inset-0.5 bg-gradient-to-r from-navyPrimary to-navyAccent rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-300"></div>
                                 <img src="headshot.jpg" 
                                      onerror="this.src='https://ui-avatars.com/api/?name=Ali+Rizvi&background=1e3a8a&color=ffffff&size=300'"
@@ -74,37 +74,37 @@
                                      class="relative w-full aspect-square rounded-2xl object-cover object-center border border-slate-200 shadow-md">
                             </div>
 
-                            <!-- Right: Compact Vertical Stack (LinkedIn -> GitHub -> Medium) -->
-                            <nav aria-label="Social and Portfolio Links" class="flex-1 flex flex-col justify-center gap-1.5 font-mono text-[11px]">
-                                <!-- TODO: Replace with your direct LinkedIn profile slug -->
-                                <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG" target="_blank" rel="noopener noreferrer" 
-                                   class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-slate-50 hover:bg-navyPrimary/5 border border-slate-200 hover:border-navyPrimary/40 text-slate-700 hover:text-navyPrimary transition group">
-                                    <span class="flex items-center gap-1.5 font-medium">
-                                        <i class="fa-brands fa-linkedin text-xs text-[#0A66C2]"></i>
-                                        <span>LinkedIn</span>
-                                    </span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-slate-400 group-hover:text-navyPrimary transition"></i>
-                                </a>
-                            
-                                <a href="https://github.com/alijrizvi" target="_blank" rel="noopener noreferrer" 
-                                   class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-slate-50 hover:bg-navyPrimary/5 border border-slate-200 hover:border-navyPrimary/40 text-slate-700 hover:text-navyPrimary transition group">
-                                    <span class="flex items-center gap-1.5 font-medium">
-                                        <i class="fa-brands fa-github text-xs text-slate-900"></i>
-                                        <span>GitHub</span>
-                                    </span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-slate-400 group-hover:text-navyPrimary transition"></i>
-                                </a>
-                            
-                                <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" rel="noopener noreferrer" 
-                                   class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-slate-50 hover:bg-navyPrimary/5 border border-slate-200 hover:border-navyPrimary/40 text-slate-700 hover:text-navyPrimary transition group">
-                                    <span class="flex items-center gap-1.5 font-medium">
-                                        <i class="fa-brands fa-medium text-xs text-slate-900"></i>
-                                        <span>Medium</span>
-                                    </span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] text-slate-400 group-hover:text-navyPrimary transition"></i>
-                                </a>
+                            <!-- Right-Aligned Diamond Formation (Icon-Only, Uniform Size) -->
+                            <nav aria-label="Social and Portfolio Links" class="flex-1 flex justify-end pr-2 sm:pr-3">
+                                <div class="grid grid-cols-2 gap-2.5 rotate-45 p-1">
+                                    <!-- Top Point of Diamond: LinkedIn -->
+                                    <!-- TODO: Replace YOUR_LINKEDIN_SLUG with your direct LinkedIn handle -->
+                                    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG" target="_blank" rel="noopener noreferrer" title="LinkedIn"
+                                       class="w-10 h-10 rounded-xl bg-slate-50 hover:bg-navyPrimary/5 border border-slate-200 hover:border-navyPrimary/40 flex items-center justify-center shadow-sm hover:shadow transition group">
+                                        <i class="fa-brands fa-linkedin text-base text-[#0A66C2] -rotate-45 group-hover:scale-110 transition-transform"></i>
+                                    </a>
+
+                                    <!-- Right Point of Diamond: GitHub -->
+                                    <a href="https://github.com/alijrizvi" target="_blank" rel="noopener noreferrer" title="GitHub"
+                                       class="w-10 h-10 rounded-xl bg-slate-50 hover:bg-navyPrimary/5 border border-slate-200 hover:border-navyPrimary/40 flex items-center justify-center shadow-sm hover:shadow transition group">
+                                        <i class="fa-brands fa-github text-base text-slate-900 -rotate-45 group-hover:scale-110 transition-transform"></i>
+                                    </a>
+
+                                    <!-- Left Point of Diamond: Medium -->
+                                    <a href="https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5" target="_blank" rel="noopener noreferrer" title="Medium Portfolio"
+                                       class="w-10 h-10 rounded-xl bg-slate-50 hover:bg-navyPrimary/5 border border-slate-200 hover:border-navyPrimary/40 flex items-center justify-center shadow-sm hover:shadow transition group">
+                                        <i class="fa-brands fa-medium text-base text-slate-900 -rotate-45 group-hover:scale-110 transition-transform"></i>
+                                    </a>
+
+                                    <!-- Bottom Point Placeholder (Maintains Symmetrical Diamond Geometry) -->
+                                    <div aria-hidden="true" class="w-10 h-10 rounded-xl border border-dashed border-slate-200/70 bg-slate-50/30 flex items-center justify-center">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-navyAccent/40 -rotate-45"></span>
+                                    </div>
+                                </div>
                             </nav>
-                        <!-- Name, Title & Certifications -->
+                        </div>
+
+                        <!-- Name, Title & Certifications (Properly Inside Left Card) -->
                         <div class="text-left space-y-1">
                             <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Ali Rizvi</h1>
                             <p class="text-navyAccent font-semibold text-xs sm:text-sm whitespace-nowrap">
@@ -172,7 +172,7 @@
 
                     <!-- Primary Conversion CTA -->
                     <div class="pt-2">
-                        <!-- TODO: Replace with your direct Upwork freelancer profile URL -->
+                        <!-- TODO: Replace ~YOUR_UPWORK_ID with your direct Upwork freelancer profile URL -->
                         <a href="https://www.upwork.com/freelancers/~YOUR_UPWORK_ID" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center space-x-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm py-3.5 px-4 rounded-xl shadow-md transition duration-200">
                             <i class="fa-solid fa-briefcase"></i>
                             <span>Hire Me on Upwork</span>
@@ -183,7 +183,7 @@
             </aside>
 
             <!-- ================= RIGHT COLUMN: INTERACTIVE WORK SHOWCASE ================= -->
-            <section class="lg:col-span-8 xl:col-span-8 space-y-6">
+            <section class="lg:col-span-7 xl:col-span-8 space-y-6">
                 
                 <!-- Section Header & Filter Toggles -->
                 <div class="bg-surfaceBg border border-borderLight p-5 rounded-2xl shadow-sm space-y-4">
