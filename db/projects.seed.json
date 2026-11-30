@@ -1,0 +1,229 @@
+[
+  {
+    "slug": "ufc",
+    "tab": "ai",
+    "position": 1,
+    "title": "Next-Gen AI Data Science: The UFC Decision Intelligence Platform",
+    "url": "https://medium.com/python-in-plain-english/next-gen-data-science-the-ufc-decision-intelligence-engine-ca91ed7161ed",
+    "repoUrl": "https://github.com/alijrizvi/ufc_mma-fightpred-decision-engine",
+    "domain": "Sports Analytics",
+    "badge": "Next-Level Data Science: Human Judgment | Agentic Analytics | MLOps",
+    "badgeStyle": "bg-green-50 text-green-800 border-green-200",
+    "description": "Engineered a Streamlit application powered by local DuckDB, UFCStats-based feature ingestion and engineering, and multi-agentic AI workflows with all documentation in Decision Logs. Transforms fighter data into unique competitor \"rating cards\" and creates bout simulations for every 1v1 match-up + fight breakdowns. Backed by continuous (weekly) model deployment and quality monitoring.",
+    "skills": [
+      "AI-Powered Data Science & Machine Learning",
+      "Agentic Analytics",
+      "Agentic AI Architecture",
+      "MLOps",
+      "Containerization (Docker) & CI/CD"
+    ],
+    "highlightIcon": "fa-solid fa-play",
+    "highlightText": "Live Sports Simulations",
+    "highlightStyle": "text-emerald-700"
+  },
+  {
+    "slug": "football",
+    "tab": "ai",
+    "position": 2,
+    "title": "Intelligent Data Systems: A European Footballer Archetype Engine",
+    "url": "https://medium.com/data-science-collective/intelligent-data-systems-designing-a-european-footballer-archetype-engine-cf776711b1d8",
+    "domain": "Sports Analytics",
+    "badge": "Production-grade AI Systems & Sports Decision Science",
+    "badgeStyle": "bg-orange-50 text-orange-800 border-orange-200",
+    "description": "Built a fully intelligent data + ML system, backed by dynamically updating streamed data from Statsbomb Hudl as well as feature-engineering + PCA + Clustering models for player classification, to re-engineer & optimize scouting methodologies in modern football.",
+    "skills": [
+      "PCA",
+      "Agentic AI",
+      "Semantic Analytics",
+      "Streamlit",
+      "Sports ML"
+    ],
+    "highlightIcon": "fa-solid fa-chart-column",
+    "highlightText": "Cutting-edge Player Scouting & Evaluation",
+    "highlightStyle": "text-emerald-700"
+  },
+  {
+    "slug": "batcomputer",
+    "tab": "ai",
+    "position": 3,
+    "title": "The Batcomputer Copilot: How I Built a WayneTech Decision Engine for Emergency Logistics",
+    "url": "https://medium.com/ai-in-plain-english/the-batcomputer-copilot-how-i-built-a-waynetech-decision-engine-for-emergency-logistics-d19ba9a58ae2",
+    "domain": "Decision Intelligence",
+    "badge": "Tactical Decision Engine & Agentic Copilot",
+    "badgeStyle": "bg-indigo-50 text-indigo-800 border-indigo-200",
+    "description": "Architected a real-time tactical decision intelligence engine and LLM copilot designed for high-stakes emergency dispatch and resource allocation, combining geospatial optimization, multi-agent reasoning, and deterministic operational guardrails.",
+    "skills": [
+      "Decision Intelligence",
+      "Agentic Copilot",
+      "Operations Research",
+      "LLM Orchestration",
+      "Streamlit"
+    ],
+    "highlightIcon": "fa-solid fa-shield-cat",
+    "highlightText": "Real-Time Emergency Routing",
+    "highlightStyle": "text-indigo-700"
+  },
+  {
+    "slug": "churn",
+    "tab": "ai",
+    "position": 4,
+    "title": "Enterprise Customer Churn Predictor: Agile PM & Statistical Modeling",
+    "url": "https://medium.com/ai-in-plain-english/enterprise-customer-churn-predictor-when-ai-systems-empower-data-science-through-agile-pm-987749497db6",
+    "domain": "Enterprise B2B",
+    "badge": "Predictive ML & Decision Science",
+    "badgeStyle": "bg-emerald-50 text-emerald-800 border-emerald-200",
+    "description": "Built an enterprise churn prediction model deploying XGBoost and Random Forest algorithms. Validated feature impacts using ANOVA and A/B hypothesis testing to quantify customer lifetime value (LTV) risk and retention opportunities.",
+    "skills": [
+      "XGBoost",
+      "Random Forests",
+      "ANOVA & A/B Testing",
+      "Agile PM",
+      "Customer LTV"
+    ],
+    "highlightIcon": "fa-solid fa-shield-halved",
+    "highlightText": "Retention Lift Focus",
+    "highlightStyle": "text-emerald-700"
+  },
+  {
+    "slug": "retailCopilot",
+    "tab": "ai",
+    "position": 5,
+    "title": "AI-Powered Retail Analytics: An End-to-End Decision Intelligence Copilot",
+    "url": "https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5",
+    "domain": "Retail & E-Commerce",
+    "badge": "Flagship AI Copilot",
+    "badgeStyle": "bg-blue-50 text-blue-800 border-blue-200",
+    "description": "Engineered an interactive Streamlit application powered by DuckDB, ARIMA/LSTM time-series forecasting, and a local LLM decision interface. Automatically converts raw SQL sales feeds into dynamic pricing recommendations and revenue optimization advice.",
+    "skills": [
+      "Time Series (ARIMA/LSTM)",
+      "DuckDB",
+      "Streamlit",
+      "Local LLMs (Ollama)",
+      "Dynamic Pricing"
+    ],
+    "highlightIcon": "fa-solid fa-chart-line",
+    "highlightText": "Automated Pricing Insights",
+    "highlightStyle": "text-emerald-700"
+  },
+  {
+    "slug": "aiBlueprint",
+    "tab": "ai",
+    "position": 6,
+    "title": "The AI Engineer Blueprint: Bridging Data Science & Production LLMs",
+    "url": "https://medium.com/@alijrizvi/list/data-science-machine-learning-ai-36776666bcd5",
+    "domain": "AI Engineering",
+    "badge": "Systems Design & LLM Engineering",
+    "badgeStyle": "bg-purple-50 text-purple-800 border-purple-200",
+    "description": "Comprehensive technical framework detailing production RAG architectures, Model Context Protocol (MCP) server integration, and asynchronous Claude/Ollama API orchestration for enterprise AI deployments.",
+    "skills": [
+      "Model Context Protocol (MCP)",
+      "RAG Pipelines",
+      "Agentic AI Workflows",
+      "Ollama & Claude API",
+      "Systems Engineering"
+    ],
+    "highlightIcon": "fa-solid fa-network-wired",
+    "highlightText": "Full-Stack AI Architecture",
+    "highlightStyle": "text-purple-700"
+  },
+  {
+    "slug": "clickstream",
+    "tab": "stats",
+    "position": 1,
+    "title": "Driving Omnichannel Conversion Through Clickstream Intelligence",
+    "url": "https://medium.com/venturehq/driving-omnichannel-conversion-through-clickstream-intelligence-3b2e63ded83d",
+    "domain": "Digital & Retail Analytics",
+    "badge": "Behavioral Analytics & Funnel Optimization",
+    "badgeStyle": "bg-sky-50 text-sky-800 border-sky-200",
+    "description": "Analyzed multi-touchpoint clickstream telemetry and customer journey sequences to uncover high-friction drop-off nodes, quantify attribution pathways, and drive measurable omnichannel conversion lift.",
+    "skills": [
+      "Clickstream Telemetry",
+      "Conversion Funnel Analysis",
+      "Multi-Touch Attribution",
+      "Omnichannel Strategy"
+    ],
+    "highlightIcon": "fa-solid fa-route",
+    "highlightText": "Omnichannel Funnel Intelligence",
+    "highlightStyle": "text-sky-700"
+  },
+  {
+    "slug": "breastCancer",
+    "tab": "stats",
+    "position": 2,
+    "title": "A Biostatistical Approach to Breast Cancer with Advanced Analytics Modeling",
+    "url": "https://medium.com/ai-in-plain-english/a-biostatistical-approach-to-breast-cancer-with-advanced-analytics-modeling-15b69864abee",
+    "domain": "Healthcare Analytics",
+    "badge": "Biostatistics & Multivariate Analysis",
+    "badgeStyle": "bg-amber-50 text-amber-800 border-amber-200",
+    "description": "Applied Principal Component Analysis (PCA) for high-dimensional feature reduction, combined with L1/L2 Regularized Logistic Regression and Chi-Squared goodness-of-fit testing to isolate high-confidence diagnostic predictors.",
+    "skills": [
+      "PCA Dimensionality Reduction",
+      "Logistic Regression (L1/L2)",
+      "Chi-Squared Tests",
+      "Biostatistics"
+    ],
+    "highlightIcon": "fa-solid fa-microscope",
+    "highlightText": "High-Precision Feature Selection",
+    "highlightStyle": "text-emerald-700"
+  },
+  {
+    "slug": "dynamicPricing",
+    "tab": "stats",
+    "position": 3,
+    "title": "Business Optimization with Data-Driven Dynamic Pricing Model",
+    "url": "https://medium.com/ai-in-plain-english/business-optimization-with-data-driven-dynamic-pricing-model-c4f7d203543f",
+    "domain": "Pricing & Revenue Science",
+    "badge": "Econometrics & Revenue Optimization",
+    "badgeStyle": "bg-teal-50 text-teal-800 border-teal-200",
+    "description": "Engineered an elasticity-aware dynamic pricing framework using statistical demand modeling and margin optimization algorithms to balance volume growth against unit profitability across fluctuating market conditions.",
+    "skills": [
+      "Price Elasticity Modeling",
+      "Margin Optimization",
+      "Demand Forecasting",
+      "Regression & Simulation"
+    ],
+    "highlightIcon": "fa-solid fa-tags",
+    "highlightText": "Algorithmic Revenue & Margin Lift",
+    "highlightStyle": "text-teal-700"
+  },
+  {
+    "slug": "scalingEcommerce",
+    "tab": "de",
+    "position": 1,
+    "title": "Scaling an E-Commerce Analytics Platform: An End-to-End Data and AI Project",
+    "url": "https://medium.com/aws-in-plain-english/scaling-an-e-commerce-analytics-platform-an-end-to-end-data-and-ai-project-875afe5d18db",
+    "domain": "Cloud Data Engineering",
+    "badge": "Cloud Data Architecture & End-to-End Pipelines",
+    "badgeStyle": "bg-cyan-50 text-cyan-800 border-cyan-200",
+    "description": "Designed and scaled an end-to-end cloud analytics platform capable of ingesting high-volume transactional e-commerce streams, automating ETL transformations, and serving low-latency analytical tables for downstream BI and AI workloads.",
+    "skills": [
+      "AWS Cloud Architecture",
+      "ETL / ELT Pipelines",
+      "Data Modeling",
+      "Scalable Analytics"
+    ],
+    "highlightIcon": "fa-solid fa-server",
+    "highlightText": "Production Cloud Data Platform",
+    "highlightStyle": "text-cyan-700"
+  },
+  {
+    "slug": "dataWarehouse",
+    "tab": "de",
+    "position": 2,
+    "title": "Data Engineering: Building a Data Warehouse from Scratch",
+    "url": "https://medium.com/aws-in-plain-english/data-engineering-building-adata-warehouse-from-scratch-baac9b8ecb9d",
+    "domain": "Data Warehousing",
+    "badge": "Dimensional Modeling & Enterprise Warehousing",
+    "badgeStyle": "bg-slate-100 text-slate-800 border-slate-300",
+    "description": "Architected a production-grade analytical data warehouse from the ground up—implementing star/snowflake schemas, Bronze-Silver-Gold medallion staging layers, idempotent SQL ingestion pipelines, and automated data quality checks.",
+    "skills": [
+      "Data Warehousing",
+      "Dimensional Modeling (Star Schema)",
+      "Medallion Architecture",
+      "SQL & ETL"
+    ],
+    "highlightIcon": "fa-solid fa-database",
+    "highlightText": "End-to-End Warehouse Architecture",
+    "highlightStyle": "text-slate-700"
+  }
+]
