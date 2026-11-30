@@ -1,0 +1,16 @@
+# Render.com blueprint for the API (free plan). Secrets are set in the Render dashboard.
+services:
+  - type: web
+    name: alijrizvi-portfolio-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start -w apps/api
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: ALLOWED_ORIGIN
+        value: https://alijrizvi.github.io
